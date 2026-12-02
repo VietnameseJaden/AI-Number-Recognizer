@@ -1,0 +1,4 @@
+numpy==2.5.5
+picamera2==0.3.39
+sense_hat==2.6.0
+tensorflow==2.22.0
